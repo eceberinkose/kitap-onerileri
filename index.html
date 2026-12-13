@@ -3,204 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Okuma Köşesi | Kitap Önerileri</title>
-    <style>
-        :root {
-            --bg: #faf6f0;
-            --card: #ffffff;
-            --primary: #7c3f2c;
-            --accent: #b86b4b;
-            --text: #2d2926;
-            --muted: #6b635b;
-            --border: #e6dfd5;
-        }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        body {
-            font-family: 'Georgia', 'Times New Roman', serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
-            padding: 20px;
-        }
-        .container {
-            max-width: 900px;
-            margin: 20px auto;
-        }
-        header {
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-            color: #fffdf9;
-            padding: 45px 30px;
-            border-radius: 14px;
-            text-align: center;
-            box-shadow: 0 6px 20px rgba(124, 63, 44, 0.15);
-            margin-bottom: 35px;
-        }
-        header h1 {
-            font-size: 2.3rem;
-            margin-bottom: 10px;
-            letter-spacing: 0.5px;
-        }
-        header p {
-            font-family: 'Segoe UI', Tahoma, sans-serif;
-            font-size: 1.05rem;
-            opacity: 0.92;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-            gap: 22px;
-        }
-        .book-card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 24px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: transform 0.2s ease;
-        }
-        .book-card:hover {
-            transform: translateY(-4px);
-        }
-        .tag {
-            display: inline-block;
-            font-family: 'Segoe UI', Tahoma, sans-serif;
-            font-size: 0.78rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            background: #f3e8dd;
-            color: var(--primary);
-            padding: 4px 10px;
-            border-radius: 20px;
-            margin-bottom: 12px;
-            width: fit-content;
-        }
-        .book-card h2 {
-            font-size: 1.35rem;
-            color: var(--primary);
-            margin-bottom: 4px;
-        }
-        .author {
-            font-family: 'Segoe UI', Tahoma, sans-serif;
-            font-size: 0.92rem;
-            color: var(--muted);
-            font-weight: 600;
-            margin-bottom: 14px;
-        }
-        .desc {
-            font-family: 'Segoe UI', Tahoma, sans-serif;
-            font-size: 0.95rem;
-            color: var(--text);
-            margin-bottom: 16px;
-        }
-        .quote {
-            font-style: italic;
-            font-size: 0.9rem;
-            color: var(--muted);
-            border-left: 3px solid var(--accent);
-            padding-left: 12px;
-            background: #fcfaf7;
-            padding: 10px 12px;
-            border-radius: 0 6px 6px 0;
-        }
-        footer {
-            text-align: center;
-            margin-top: 40px;
-            padding: 20px;
-            font-family: 'Segoe UI', Tahoma, sans-serif;
-            font-size: 0.88rem;
-            color: var(--muted);
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <header>
-            <h1>Okuma Köşesi</h1>
-            <p>İnsan ruhuna dokunan, düşündüren ve iz bırakan seçilmiş kitap önerileri</p>
-        </header>
-
-        <main class="grid">
-            <article class="book-card">
-                <div>
-                    <span class="tag">Psikoloji &amp; İlişkiler</span>
-                    <h2>İnsan Olmak</h2>
-                    <div class="author">Engin Geçtan</div>
-                    <p class="desc">Bireyin kendi iç dünyasıyla, korkularıyla ve toplumla kurduğu ilişkileri sade ve derinlikli bir dille ele alan başucu eseri.</p>
-                </div>
-                <div class="quote">"İnsan, kendi yaşamının sorumluluğunu üstlendiği ölçüde özgürleşir."</div>
-            </article>
-
-            <article class="book-card">
-                <div>
-                    <span class="tag">Dünya Klasikleri</span>
-                    <h2>Suç ve Ceza</h2>
-                    <div class="author">Fyodor Dostoyevski</div>
-                    <p class="desc">Vicdan, adalet ve insan psikolojisinin en karanlık köşelerini sorgulayan, edebiyat tarihinin en sarsıcı romanlarından biri.</p>
-                </div>
-                <div class="quote">"Acı ve keder, büyük bir bilinç ve derin bir yürek için her zaman zorunludur."</div>
-            </article>
-
-            <article class="book-card">
-                <div>
-                    <span class="tag">Modern Klasikler</span>
-                    <h2>Simyacı</h2>
-                    <div class="author">Paulo Coelho</div>
-                    <p class="desc">Kendi kişisel menkıbesinin peşinden giden genç bir çobanın hikayesi üzerinden hayallerin ve işaretlerin anlamını anlatan ilham verici bir yolculuk.</p>
-                </div>
-                <div class="quote">"Bir şeyi gerçekten istediğin zaman, bütün evren onu gerçekleştirmen için işbirliği yapar."</div>
-            </article>
-
-            <article class="book-card">
-                <div>
-                    <span class="tag">Türk Edebiyatı</span>
-                    <h2>Kürk Mantolu Madonna</h2>
-                    <div class="author">Sabahattin Ali</div>
-                    <p class="desc">İçe kapanık bir adamın günlükleri aracılığıyla ortaya çıkan unutulmaz bir aşkın ve insan ruhundaki kırılganlıkların hikayesi.</p>
-                </div>
-                <div class="quote">"Dünyada hiçbir şey, insanın içindeki yalnızlık kadar derin değildir."</div>
-            </article>
-
-            <article class="book-card">
-                <div>
-                    <span class="tag">Felsefe &amp; Yaşam</span>
-                    <h2>İnsanın Anlam Arayışı</h2>
-                    <div class="author">Viktor E. Frankl</div>
-                    <p class="desc">En zorlu koşullarda bile hayata tutunmanın ve yaşamda bir anlam bulmanın gücünü anlatan sarsıcı bir tanıklık ve psikoloji klasiği.</p>
-                </div>
-                <div class="quote">"Yaşamak için bir 'neden'i olan kişi, hemen her 'nasıl'a dayanabilir."</div>
-            </article>
-
-            <article class="book-card">
-                <div>
-                    <span class="tag">Distopya</span>
-                    <h2>1984</h2>
-                    <div class="author">George Orwell</div>
-                    <p class="desc">Bireysel özgürlüklerin, dilin ve düşüncenin kontrol altına alındığı bir dünyada hakikat arayışını konu alan çarpıcı bir klasik.</p>
-                </div>
-                <div class="quote">"Özgürlük, iki kere ikinin dört ettiğini söyleyebilmektir."</div>
-            </article>
-        </main>
-
-        <footer>
-            Okuma Köşesi — Edebiyat ve Kitap Önerileri Platformu
-        </footer>
-    </div>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Okuma Köşesi | 20 Seçkin Kitap Önerisi</title>
     <style>
         :root {
@@ -515,4 +317,112 @@
                     <div class="author">Irvin D. Yalom</div>
                     <p class="desc">19. yüzyıl Viyana'sında filozof Friedrich Nietzsche ile doktor Josef Breuer arasında geçen, umutsuzluk ve iyileşme üzerine kurgusal bir başyapıt.</p>
                 </div>
-                <div class="quote">"
+                <div class="quote">"Yaşamını değiştirmezsen, onu sonsuza dek tekrar tekrar yaşamak zorunda kalacaksın."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Distopya</span><span class="num">#18</span></div>
+                    <h2>Cesur Yeni Dünya</h2>
+                    <div class="author">Aldous Huxley</div>
+                    <p class="desc">Acının ve duyguların yapay mutlulukla yok edildiği bir gelecekte bireysel özgürlüğün ve sanatın bedelini sorgulayan klasik.</p>
+                </div>
+                <div class="quote">"Ben rahatlık istemiyorum. Ben Tanrı'yı, şiiri, gerçek tehlikeyi, özgürlüğü ve iyiliği istiyorum."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Sosyal Eleştiri</span><span class="num">#19</span></div>
+                    <h2>Bülbülü Öldürmek</h2>
+                    <div class="author">Harper Lee</div>
+                    <p class="desc">Önyargı, adalet ve vicdan kavramlarını küçük bir kız çocuğunun gözünden ve idealist bir avukatın savunmasından anlatan ölümsüz roman.</p>
+                </div>
+                <div class="quote">"Bir insanı gerçekten anlayabilmek için, onun ayakkabılarını giyip içinde biraz dolaşmak gerekir."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Dünya Klasikleri</span><span class="num">#20</span></div>
+                    <h2>Beyaz Diş</h2>
+                    <div class="author">Jack London</div>
+                    <p class="desc">Vahşi doğanın acımasız yasalarından insan sevgisine uzanan yarı kurt yarı köpek Beyaz Diş'in hayatta kalma ve uyum mücadelesi.</p>
+                </div>
+                <div class="quote">"Yaşamın özü, koşullara uyum sağlayabilme gücünde gizlidir."</div>
+            </article>
+        </main>
+
+        <footer>
+            Okuma Köşesi — 20 Seçkin Kitap Önerisi Platformu
+        </footer>
+    </div>
+</body>
+</html>
+<article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Psikoloji &amp; Şema Terapi</span><span class="num">#21</span></div>
+                    <h2>Hayatı Yeniden Keşfedin</h2>
+                    <div class="author">Jeffrey E. Young &amp; Janet S. Klosko</div>
+                    <p class="desc">Çocukluktan gelen ve yetişkinlikte tekrar eden olumsuz yaşam döngülerini (şemaları) fark edip dönüştürmenin yollarını gösteren uygulamalı psikoloji rehberi.</p>
+                </div>
+                <div class="quote">"Geçmişte hayatta kalmanızı sağlayan kalıplar, bugün özgürce yaşamanızın önündeki en büyük engel olabilir."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Türk Edebiyatı</span><span class="num">#22</span></div>
+                    <h2>Aşk-ı Memnu</h2>
+                    <div class="author">Halid Ziya Uşaklıgil</div>
+                    <p class="desc">İstanbul'un seçkin konak yaşamı içinde yasak bir tutkunun, bireysel arzuların ve toplumsal normların çatışmasını derin psikolojik tahlillerle işleyen başyapıt.</p>
+                </div>
+                <div class="quote">"İnsan kalbi, en çok kaçındığı uçurumun kenarında dolaşmaktan kendini alamaz."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Psikolojik Roman</span><span class="num">#23</span></div>
+                    <h2>Eylül</h2>
+                    <div class="author">Mehmet Rauf</div>
+                    <p class="desc">Türk edebiyatının ilk psikolojik romanı olarak kabul edilen eser; imkansız bir aşkın, içsel çatışmaların ve ruhsal çöküşün incelikli bir anatomisini sunar.</p>
+                </div>
+                <div class="quote">"Her şey çürüyor, her şey soluyor; tıpkı sonbaharın o hüzünlü eylül günleri gibi."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Türk Edebiyatı</span><span class="num">#24</span></div>
+                    <h2>Çalıkuşu</h2>
+                    <div class="author">Reşat Nuri Güntekin</div>
+                    <p class="desc">İstanbul'dan Anadolu'nun ücra köylerine uzanan genç bir öğretmen olan Feride'nin gözünden Anadolu gerçekliğini, idealizmi ve yaşam mücadelesini anlatan klasik.</p>
+                </div>
+                <div class="quote">"İnsan ne kadar uzağa giderse gitsin, yüreğindeki sevgiyi ve umudu yanında taşır."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Toplum &amp; Aile</span><span class="num">#25</span></div>
+                    <h2>Yaprak Dökümü</h2>
+                    <div class="author">Reşat Nuri Güntekin</div>
+                    <p class="desc">Değişen toplumsal değerler ve yanlış tercihler karşısında bir ailenin adım adım çözülüşünü ve Ali Rıza Bey'in sarsıcı trajedisini anlatan unutulmaz eser.</p>
+                </div>
+                <div class="quote">"Ağaçtan birer birer kopan her yaprak, geride kalan gövdeyi biraz daha savunmasız bırakır."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Türk Edebiyatı</span><span class="num">#26</span></div>
+                    <h2>Sinekli Bakkal</h2>
+                    <div class="author">Halide Edip Adıvar</div>
+                    <p class="desc">II. Abdülhamid dönemi İstanbul'unda eski bir mahalle dokusu üzerinden Doğu-Batı sentezini, gelenek ile yeniliği ve sanatın birleştirici gücünü anlatan klasik.</p>
+                </div>
+                <div class="quote">"Gerçek uyum, farklı dünyaların birbirini yok etmesinde değil, aynı ezgide buluşmasındadır."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <div class="card-top"><span class="tag">Dünya Edebiyatı</span><span class="num">#27</span></div>
+                    <h2>Portakal ve Ekmek Bıçağı</h2>
+                    <div class="author">Daisuke Satō</div>
+                    <p class="desc">Gündelik hayatın sıradan ayrıntıları içinde insan ilişkilerinin kırılganlığını, iletişim eksikliğini ve içsel arayışları sade bir anlatımla işleyen etkileyici roman.</p>
+                </div>
+                <div class="quote">"Bazen en derin duygular, söylenmeyen sözlerin ve paylaşılan sessizliklerin arasında saklıdır."</div>
+            </article>
