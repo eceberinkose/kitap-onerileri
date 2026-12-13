@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Okuma Köşesi | Kitap Önerileri</title>
+    <style>
+        :root {
+            --bg: #faf6f0;
+            --card: #ffffff;
+            --primary: #7c3f2c;
+            --accent: #b86b4b;
+            --text: #2d2926;
+            --muted: #6b635b;
+            --border: #e6dfd5;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: #fffdf9;
+            padding: 45px 30px;
+            border-radius: 14px;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(124, 63, 44, 0.15);
+            margin-bottom: 35px;
+        }
+        header h1 {
+            font-size: 2.3rem;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+        header p {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            font-size: 1.05rem;
+            opacity: 0.92;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 22px;
+        }
+        .book-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease;
+        }
+        .book-card:hover {
+            transform: translateY(-4px);
+        }
+        .tag {
+            display: inline-block;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            background: #f3e8dd;
+            color: var(--primary);
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            width: fit-content;
+        }
+        .book-card h2 {
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+        .author {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            font-size: 0.92rem;
+            color: var(--muted);
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+        .desc {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            font-size: 0.95rem;
+            color: var(--text);
+            margin-bottom: 16px;
+        }
+        .quote {
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--muted);
+            border-left: 3px solid var(--accent);
+            padding-left: 12px;
+            background: #fcfaf7;
+            padding: 10px 12px;
+            border-radius: 0 6px 6px 0;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            font-size: 0.88rem;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Okuma Köşesi</h1>
+            <p>İnsan ruhuna dokunan, düşündüren ve iz bırakan seçilmiş kitap önerileri</p>
+        </header>
+
+        <main class="grid">
+            <article class="book-card">
+                <div>
+                    <span class="tag">Psikoloji &amp; İlişkiler</span>
+                    <h2>İnsan Olmak</h2>
+                    <div class="author">Engin Geçtan</div>
+                    <p class="desc">Bireyin kendi iç dünyasıyla, korkularıyla ve toplumla kurduğu ilişkileri sade ve derinlikli bir dille ele alan başucu eseri.</p>
+                </div>
+                <div class="quote">"İnsan, kendi yaşamının sorumluluğunu üstlendiği ölçüde özgürleşir."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <span class="tag">Dünya Klasikleri</span>
+                    <h2>Suç ve Ceza</h2>
+                    <div class="author">Fyodor Dostoyevski</div>
+                    <p class="desc">Vicdan, adalet ve insan psikolojisinin en karanlık köşelerini sorgulayan, edebiyat tarihinin en sarsıcı romanlarından biri.</p>
+                </div>
+                <div class="quote">"Acı ve keder, büyük bir bilinç ve derin bir yürek için her zaman zorunludur."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <span class="tag">Modern Klasikler</span>
+                    <h2>Simyacı</h2>
+                    <div class="author">Paulo Coelho</div>
+                    <p class="desc">Kendi kişisel menkıbesinin peşinden giden genç bir çobanın hikayesi üzerinden hayallerin ve işaretlerin anlamını anlatan ilham verici bir yolculuk.</p>
+                </div>
+                <div class="quote">"Bir şeyi gerçekten istediğin zaman, bütün evren onu gerçekleştirmen için işbirliği yapar."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <span class="tag">Türk Edebiyatı</span>
+                    <h2>Kürk Mantolu Madonna</h2>
+                    <div class="author">Sabahattin Ali</div>
+                    <p class="desc">İçe kapanık bir adamın günlükleri aracılığıyla ortaya çıkan unutulmaz bir aşkın ve insan ruhundaki kırılganlıkların hikayesi.</p>
+                </div>
+                <div class="quote">"Dünyada hiçbir şey, insanın içindeki yalnızlık kadar derin değildir."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <span class="tag">Felsefe &amp; Yaşam</span>
+                    <h2>İnsanın Anlam Arayışı</h2>
+                    <div class="author">Viktor E. Frankl</div>
+                    <p class="desc">En zorlu koşullarda bile hayata tutunmanın ve yaşamda bir anlam bulmanın gücünü anlatan sarsıcı bir tanıklık ve psikoloji klasiği.</p>
+                </div>
+                <div class="quote">"Yaşamak için bir 'neden'i olan kişi, hemen her 'nasıl'a dayanabilir."</div>
+            </article>
+
+            <article class="book-card">
+                <div>
+                    <span class="tag">Distopya</span>
+                    <h2>1984</h2>
+                    <div class="author">George Orwell</div>
+                    <p class="desc">Bireysel özgürlüklerin, dilin ve düşüncenin kontrol altına alındığı bir dünyada hakikat arayışını konu alan çarpıcı bir klasik.</p>
+                </div>
+                <div class="quote">"Özgürlük, iki kere ikinin dört ettiğini söyleyebilmektir."</div>
+            </article>
+        </main>
+
+        <footer>
+            Okuma Köşesi — Edebiyat ve Kitap Önerileri Platformu
+        </footer>
+    </div>
+</body>
+</html>
